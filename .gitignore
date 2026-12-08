@@ -1,0 +1,10 @@
+cat << 'EOF' > .gitignore
+esp32_firmware/managed_components/
+esp32_firmware/sdkconfig
+esp32_firmware/sdkconfig.old
+arduino_firmware/build/
+*.hex
+*.elf
+*.bin
+secrets.h
+EOF
